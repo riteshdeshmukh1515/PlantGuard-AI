@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# ML Models
+*.h5
+*.pth
+*.pt
+
+# Dataset
+PlantVillage/
+dataset/
+data/
+
+# Environment
+.env
+
+# Frontend
+node_modules/
+dist/
+
+# VS Code
+.vscode/
